@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full overflow-hidden">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Animate Methods</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script type="module" src="./main.js"></script>
+  </head>
+  <body class="p-3 bg-gray-800 text-white border-2 border-white h-full overflow-auto">
+    <h2 class="mb-2 text-xl font-bold">Simple Animation</h2>
+    <div class="orange-ball component-1 w-20 h-20 bg-orange-600 rounded-full"></div>
+    <p>Looping count: <span id="value">0</span></p>
+
+    <h2 class="mb-2 mt-24 text-xl font-bold">Animation With Playback Control</h2>
+    <div class="red-ball component-1 w-20 h-20 bg-red-600 rounded-full"></div>
+    <div class="mt-80">
+      <p>Status: <span id="status">idle</span></p>      
+      <p>Looping count: <span id="loop-count-2">0</span></p>      
+      <button id="play-button" class="py-1 px-3 bg-blue-500 text-white rounded border-0 me-1">Play</button>
+      <button id="pause-button" class="py-1 px-3 bg-gray-700 text-white rounded border-0 me-1">Pause</button>
+      <button id="resume-button" class="py-1 px-3 bg-gray-700 text-white rounded border-0 me-1">Resume</button>
+      <button id="stop-button" class="py-1 px-3 bg-red-500 text-white rounded border-0">Stop</button>
+    </div>
+   
+  </body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full overflow-hidden">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Animate Methods</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script type="module" src="./main.js"></script>
+  </head>
+  <body class="p-3 bg-gray-800 text-white border-2 border-white h-full overflow-auto">
+    <h2 class="mb-2 text-xl font-bold">Simple Timeline With Animation Creation</h2>
+    <div class="relative w-96 h-52 border-2 border-yellow-900 rounded">
+      <div class="white-ball absolute left-0 top-20 w-10 h-10 bg-white rounded-full"></div>
+      <div class="red-ball absolute right-44 top-20 w-10 h-10 bg-red-600 rounded-full"></div>
+      <div class="purple-ball absolute right-32 top-20 w-10 h-10 bg-purple-600 rounded-full"></div>
+    </div>
+    <p>Looping count: <span id="value">0</span></p>
+
+    <h2 class="mb-2 text-xl font-bold mt-24">Simple Timeline With Animation Synchronization</h2>
+    <div class="relative w-96 h-52 border-2 border-yellow-900 rounded">
+      <div class="white-ball-2 absolute left-0 top-20 w-10 h-10 bg-white rounded-full"></div>
+      <div class="red-ball-2 absolute right-44 top-20 w-10 h-10 bg-red-600 rounded-full"></div>
+      <div class="purple-ball-2 absolute right-32 top-20 w-10 h-10 bg-purple-600 rounded-full"></div>
+    </div>
+    <p>Looping count: <span id="value-2">0</span></p>
+
+    <h2 class="mb-2 text-xl font-bold mt-24">Simple Timeline With Playback Control and Time Postion</h2>
+    <button id="play-button" class="py-1 px-3 bg-blue-500 text-white rounded border-0 mb-2">Play</button>
+    <div class="relative w-96 h-52 border-2 border-yellow-900 rounded">
+      <div class="first-square absolute left-0 top-0 w-10 h-10 bg-white rounded"></div>
+      <div class="second-square absolute right-44 top-0 w-10 h-10 bg-red-600 rounded"></div>
+      <div class="third-square absolute right-0 top-0 w-10 h-10 bg-purple-600 rounded"></div>
+
+       <div id="bubble-white" class="invisible absolute left-0 bottom-24 w-max h-6 bg-white rounded-md text-black text-xs p-1 flex justify-center items-center">
+            Function A called
+        </div>
+      <div id="spark-white" class="absolute bottom-2 left-12 invisible">
+        <div class="relative">
+          <div class="w-4 bottom-0 left-0 absolute origin-bottom-left -rotate-90 border-b-2 border-white"></div>
+          <div class="w-4 bottom-0 left-0 absolute origin-bottom-left -rotate-45 border-b-2 border-white"></div>
+          <div class="w-4 bottom-0 left-0 absolute origin-bottom-left border-b-2 border-white"></div>
+        </div>
+      </div>
+
+      <div id="bubble-red" class="invisible absolute right-36 bottom-24 w-max h-6 bg-white rounded-md text-black text-xs p-1 flex justify-center items-center">
+        Function B called
+      </div>
+      <div id="spark-red" class="invisible absolute bottom-2 right-40">
+        <div class="relative">
+            <div class="absolute bottom-0 left-0 w-4 origin-bottom-left -rotate-45 border-b-2 border-red-600"></div>
+            <div class="absolute bottom-0 left-0 w-4 origin-bottom-left -rotate-90 border-b-2 border-red-600"></div>
+            <div class="absolute bottom-0 left-0 w-4 origin-bottom-left border-b-2 border-red-600"></div>
+        </div>
+      </div>
+
+      <div id="bubble-purple" class="invisible absolute right-0 bottom-24 w-max h-6 bg-white rounded-md text-black text-xs p-1 flex justify-center items-center">
+        Function C called
+      </div>
+      <div id="spark-purple" class="invisible absolute bottom-2 right-16">
+        <div class="relative">
+          <div class="absolute bottom-0 left-0 w-4 origin-bottom-right rotate-45 border-b-2 border-purple-600"></div>
+          <div class="absolute bottom-0 left-0 w-4 origin-bottom-right rotate-90 border-b-2 border-purple-600"></div>
+          <div class="absolute bottom-0 left-0 w-4 origin-bottom-right border-b-2 border-purple-600"></div>
+        </div>
+      </div>
+      
+    </div>
+  </body>
+</html>
